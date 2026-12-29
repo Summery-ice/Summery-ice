@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 314" width="1000" height="314" role="img" aria-label="Ice and a cat by a rainbow over blue hills">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e2fa"/><stop offset="1" stop-color="#f4fbff"/></linearGradient>
+ <clipPath id="frame"><rect width="1000" height="314" rx="24"/></clipPath>
+ <path id="spark" d="M0 -10 Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="314" fill="url(#sky)"/>
+<circle cx="800" cy="178" r="138" fill="#fff" opacity=".29"/>
+<g fill="none" stroke-width="12" opacity=".86">
+<circle cx="802" cy="255" r="184" stroke="#f6a9ac"/>
+<circle cx="802" cy="255" r="173" stroke="#ffcc9d"/>
+<circle cx="802" cy="255" r="162" stroke="#fff1ac"/>
+<circle cx="802" cy="255" r="151" stroke="#a2e6d0"/>
+<circle cx="802" cy="255" r="140" stroke="#86c7f3"/>
+<circle cx="802" cy="255" r="129" stroke="#bcafed"/>
+</g>
+<g fill="white"><use href="#spark" x="548" y="74"/><use href="#spark" x="923" y="49"/><use href="#spark" x="833" y="167"/><use href="#spark" x="411" y="95"/><circle cx="568" cy="60" r="3"/><circle cx="723" cy="39" r="3"/><path d="M536 227a31 31 0 0 1 40 -30a45 45 0 0 1 87 6a26 26 0 0 1 36 24Z"/></g>
+<path fill="#cae8f9" d="M0 267 Q180 211 357 257 T709 241 Q850 198 1000 230V314H0Z"/>
+<path fill="#93c9eb" d="M0 290 Q190 244 365 283 T761 265 Q912 228 1000 271V314H0Z"/>
+<path fill="#5898c7" d="M0 312 Q297 285 445 310 Q657 284 762 261 Q880 235 1000 288V314H0Z"/>
+<g fill="#244866"><path d="M767 260 Q757 243 772 222 Q760 212 766 185 L779 197 Q790 194 799 197 L812 185 Q818 210 805 222 Q820 242 812 255Z"/><path d="M798 250 Q821 265 840 252 T869 252" fill="none" stroke="#244866" stroke-width="9" stroke-linecap="round"/></g>
+<path d="M773 224 Q790 229 805 222 Q830 216 841 228" fill="none" stroke="#ff9b86" stroke-width="6" stroke-linecap="round"/>
+<g fill="#20476b" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif"><text x="62" y="108" font-size="64" font-weight="bold">Hi, I'm Ice.</text><text x="65" y="166" font-size="30">Let's start at the rainbow.</text><text x="65" y="208" font-size="30">There is no end of the rainbow.</text></g>
+</g></svg>
